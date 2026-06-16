@@ -1,0 +1,10 @@
+id = "mcp-grimoire"
+name = "MCP Grimoire"
+description = "Auto-index and search project documentation via mcp-grimoire-server and Ollama"
+version = "0.1.0"
+schema_version = 1
+authors = ["Nicolas Rodriguez <nico@nicoladmin.fr>"]
+repository = "https://github.com/nicoladmin/zed-mcp-grimoire"
+
+[context_servers.mcp-grimoire]
+name = "MCP Grimoire"

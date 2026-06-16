@@ -1,0 +1,12 @@
+// These settings are only used when the project has no .mcp-grimoire.yml file;
+// when that file exists it takes priority and everything below is ignored.
+{
+  // Paths to index, relative to the project root.
+  "paths": ["doc/"],
+  // Ollama base URL.
+  "ollama_host": "http://localhost:11434",
+  // Embedding model (must be pulled in Ollama first).
+  "ollama_model": "nomic-embed-text",
+  // Maximum number of results returned per query.
+  "top_k": 5
+}
